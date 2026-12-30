@@ -1,0 +1,24 @@
+{
+  "endpoints": [
+    {
+      "endpoint_id": "EMEA-GW-01",
+      "ike_phase1_up": true,
+      "ipsec_phase2_up": true,
+      "rtt_ms": 42.0,
+      "jitter_ms": 6.5,
+      "packet_loss_pct": 0.0,
+      "cert_days_remaining": 120
+    },
+    {
+      "endpoint_id": "NA-REMOTE-14",
+      "ike_phase1_up": true,
+      "ipsec_phase2_up": false,
+      "rtt_ms": 88.0,
+      "jitter_ms": 14.0,
+      "packet_loss_pct": 1.8,
+      "cert_days_remaining": 9
+    }
+  ],
+  "resolution_minutes": [45.0, 72.0, 110.0, 64.0],
+  "sla_target_minutes": 240.0
+}
